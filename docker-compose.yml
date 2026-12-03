@@ -1,0 +1,7 @@
+services:
+  lab:
+    build: .
+    environment:
+      STUDENT_ID: ${STUDENT_ID:?set STUDENT_ID first}
+    ports:
+      - "127.0.0.1:8000:8000"   # your computer only
